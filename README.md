@@ -1,19 +1,15 @@
-# HTML-CSS-CALCULATOR
-A simple and responsive calculator built using HTML and CSS.
-Features
+# HTML & CSS Calculator
 
-Simple and clean user interface
+A simple calculator project created using HTML and CSS.
 
-Calculator button layout
+## Features
+- Simple and clean user interface
+- Calculator button layout
+- Responsive design
 
-Responsive design
+## Technologies Used
+- HTML5
+- CSS3
 
-Technologies Used
-
-HTML5
-
-CSS3
-
-Project Purpose
-
+## Project Purpose
 Created as a beginner-level web development practice project to improve HTML and CSS skills.
